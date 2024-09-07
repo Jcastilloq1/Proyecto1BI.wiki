@@ -1,4 +1,4 @@
-# Revision de datos
+# Entendimiento y preparación de datos
 
 En primer lugar, se cargan los datos y se crea una copia para que pueda ser modificada fácilmente sin afectar la original
 
